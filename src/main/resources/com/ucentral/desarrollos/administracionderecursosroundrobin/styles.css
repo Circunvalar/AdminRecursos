@@ -1,0 +1,23 @@
+.header {
+    -fx-background-color: #f5f7fa;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.section-title {
+    -fx-font-weight: bold;
+}
+
+.status {
+    -fx-font-weight: bold;
+}
+
+.muted {
+    -fx-text-fill: #666666;
+}
+
